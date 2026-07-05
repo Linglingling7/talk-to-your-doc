@@ -49,6 +49,8 @@ with st.sidebar:
     chunk_overlap = st.slider("Chunk overlap", 0, 200, 50, step=10)
     top_k = st.slider("Retrieval top-k", 1, 10, 3)
 
+
+
     st.divider()
     uploaded_files = st.file_uploader(
         "Upload documents (PDF / TXT / DOCX / MD)",
